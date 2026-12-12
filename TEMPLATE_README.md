@@ -2,7 +2,7 @@
 
 ## About Hosting Corteza
 
-Corteza is an open-source low-code platform for data applications, records, workflows, reports, privacy tooling, roles, and integrations. This template deploys stable version 2024.9.10 with PostgreSQL and generated super-administrator credentials.
+Corteza is an open-source low-code platform for data applications, records, workflows, reports, privacy tooling, roles, and integrations. This template deploys stable version 2026.9.1 with PostgreSQL and generated super-administrator credentials.
 
 Sign in with `CORTEZA_ADMIN_EMAIL` and the generated `CORTEZA_ADMIN_PASSWORD` service variable.
 
@@ -30,3 +30,7 @@ This is a one-replica starter. Validate shared object storage and multi-replica 
 ## Why Deploy Corteza on Railway?
 
 Railway provides managed HTTPS, generated credentials, private PostgreSQL networking, persistent volumes with backups, health checks, and Git-driven deployment for a complete low-code platform.
+
+## Upgrading from 2024.9
+
+Back up PostgreSQL and the data volume together before migration. Review [permission changes](https://docs.cortezaproject.org/corteza-docs/2026.9/devops-guide/upgrade/index.html) for scripts, user updates, impersonation and contextual roles before enabling workflows.

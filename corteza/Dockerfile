@@ -1,4 +1,4 @@
-FROM docker.io/cortezaproject/corteza:2024.9.10@sha256:03624fb33b18b6375b33c27a04ee01e2a9ae363c7592e9c86669125722733bb0
+FROM docker.io/cortezaproject/corteza:2026.9.1@sha256:5cb9e8c466e0ca4fe130d868e5b55c3a89e41fb13b2b6118a0b929d917b76102
 COPY entrypoint.sh /usr/local/bin/corteza-railway-entrypoint
 RUN chmod +x /usr/local/bin/corteza-railway-entrypoint
 EXPOSE 80

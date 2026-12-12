@@ -2,8 +2,8 @@
 
 ## Corteza
 
-- Version: 2024.9.10
-- Source: https://github.com/cortezaproject/corteza/tree/2024.9.10
+- Version: 2026.9.1
+- Source: https://github.com/cortezaproject/corteza/tree/2026.9.1
 - Copyright: Planet Crust, Inc. and contributors
 - License: Apache License 2.0
 

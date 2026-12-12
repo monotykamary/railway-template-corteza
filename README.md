@@ -2,13 +2,11 @@
 
 [![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/corteza-low-code?referralCode=ZqgrJ0)
 
-Deploy Corteza 2024.9.10 with embedded web applications, a generated super administrator, PostgreSQL, and durable object storage.
-
-The Deploy on Railway button is added after the published route is verified.
+Deploy Corteza 2026.9.1 with embedded web applications, a generated super administrator, PostgreSQL, and durable object storage.
 
 ## What this deploys
 
-- Corteza `2024.9.10` all-in-one server and webapps, pinned to the official image digest
+- Corteza `2026.9.1` all-in-one server and webapps, pinned to the official image digest
 - PostgreSQL `17.11-bookworm`, pinned to its Linux/AMD64 digest and initialized below the volume mount via `PGDATA`
 - Generated administrator, JWT, cookie, CSRF, and database secrets
 - Daily-backed-up Corteza object storage and PostgreSQL volumes
@@ -36,9 +34,13 @@ BASE_URL=https://your-domain.example ADMIN_EMAIL=admin@example.com ADMIN_PASSWOR
 
 ## Upstream
 
-- Source: https://github.com/cortezaproject/corteza/tree/2024.9.10
-- Release: https://github.com/cortezaproject/corteza/releases/tag/2024.9.10
+- Source: https://github.com/cortezaproject/corteza/tree/2026.9.1
+- Release: https://github.com/cortezaproject/corteza/releases/tag/2026.9.1
 - Documentation: https://docs.cortezaproject.org/
 - License: Apache License 2.0
 
 This repository contains Railway adapters and documentation. Corteza remains copyright Planet Crust and contributors and is not affiliated with Railway.
+
+## Upgrading from 2024.9
+
+Back up PostgreSQL and the data volume together before migration. Review [permission changes](https://docs.cortezaproject.org/corteza-docs/2026.9/devops-guide/upgrade/index.html) for scripts, user updates, impersonation and contextual roles before enabling workflows.
